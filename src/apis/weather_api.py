@@ -1,11 +1,11 @@
-from collections import defaultdict
-
-from dotenv import load_dotenv
 import os
 import requests
+from dotenv import load_dotenv
+from collections import defaultdict
 
 load_dotenv()
 api_key = os.getenv("WEATHER_API_KEY")
+city_woeid = os.getenv("CITY_WOEID")
 base_url = "https://api.hgbrasil.com/weather"
 
 required_result_fields = (
@@ -25,7 +25,7 @@ required_result_fields = (
 
 def get_weather_info():
     response = requests.get(
-        base_url, params={"woeid": "90200648", "key": api_key}
+        base_url, params={"woeid": city_woeid, "key": api_key}
     )  # Florianópolis,SC
     data: dict = response.json()
     results: dict | None = data.get("results")
@@ -44,5 +44,5 @@ def get_weather_info():
             ]
             continue
         data[key] = value
-        
+
     return data

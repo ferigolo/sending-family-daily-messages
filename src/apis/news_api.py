@@ -1,12 +1,10 @@
-import json
 import os
 import random
-from time import sleep
-from selenium.webdriver.remote.webelement import WebElement
-from dotenv import load_dotenv
-import pyperclip
 import requests
+from time import sleep
+from dotenv import load_dotenv
 from selenium.webdriver import Keys
+from selenium.webdriver.remote.webelement import WebElement
 
 load_dotenv()
 
