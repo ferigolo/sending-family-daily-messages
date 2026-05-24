@@ -1,0 +1,16 @@
+[project]
+name = "wpp-automation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14.0"
+dependencies = [
+    "dotenv>=0.9.9",
+    "google>=3.0.0",
+    "google-api-python-client>=2.196.0",
+    "google-auth-oauthlib>=1.4.0",
+    "google-genai>=2.0.1",
+    "pyperclip>=1.11.0",
+    "requests>=2.33.1",
+    "selenium>=4.43.0",
+]
